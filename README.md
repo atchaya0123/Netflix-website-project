@@ -1,2 +1,5 @@
-# Netflix-website-project
-Netflix Clone website using HTML, CSS, JavaScript
+# Netflix-Website-Project
+this is a html css website project
+This is a website which i fuckin created for fun and for faking the madafucking Netflix Website
+Fuck the shoits
+HellYeah  !!
